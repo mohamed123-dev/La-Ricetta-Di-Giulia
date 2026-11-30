@@ -7,38 +7,64 @@
   <title>La Ricetta Di Giulia · Les Berges du Lac 2</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&amp;family=Bricolage+Grotesque&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&amp;family=Barlow+Condensed&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script src="interactions.js" defer></script>
 </head>
-<body class="split">
+<body class="teglia">
   <a class="skip" href="#contenu">Aller au contenu</a>
   <header class="wrap">
     <a class="wordmark" href="#contenu">La Ricetta Di Giulia</a>
-    <nav aria-label="Navigation principale"><a href="#cuisine">La cuisine</a><a href="#visite">Nous trouver</a></nav>
+    <nav aria-label="Navigation principale"><a href="#cuisine">Cuisine</a><a href="#menu">Menu</a><a href="#avis">Avis</a><a href="#contact">Commander</a><a href="#visite">Adresse</a></nav>
   </header>
+  <div class="page-progress" aria-hidden="true"></div>
   <main id="contenu">
     <section class="hero wrap">
       <div class="hero-copy">
         <p class="kicker">Les Berges du Lac 2 · Grand Tunis</p>
         <h1>La Ricetta Di Giulia</h1>
         <p class="tagline">Pizza in teglia</p>
-        <a class="button" href="#cuisine">Découvrir la cuisine</a>
+        <a class="button" href="#menu">Voir le menu</a>
       </div>
       <figure class="hero-photo">
-        <img src="assets/cuisine.jpg" alt="" width="768" height="512" fetchpriority="high">
+        <img src="assets/editorial.jpg" alt="" width="397" height="397" fetchpriority="high">
         <figcaption>Photo d’illustration</figcaption>
       </figure>
     </section>
     <section class="cuisine" id="cuisine">
       <div class="wrap">
         <p class="kicker">La cuisine</p>
-        <h2>À la carte.</h2>
+        <h2>La pizza à la coupe.</h2>
         <p class="intro">Découvrez la pizza italienne en plaque, à la coupe, aux Berges du Lac 2.</p>
-        <ul class="cards">
-        <li><h3>Pizza en plaque</h3><p>Une pizza rectangulaire, typique du service à la coupe.</p></li>
-        <li><h3>Commande</h3><p>Pour voir les garnitures disponibles, consultez la carte du restaurant.</p></li>
+        <ul class="cards" aria-label="Catégories de la carte">
+          <li><a class="dish-link" href="#carte-1"><div class="dish-image"><img src="assets/specialite-1.jpg" alt="" width="480" height="312" loading="lazy"></div><h3>Pizza en plaque</h3></a></li>
+          <li><a class="dish-link" href="#carte-2"><div class="dish-image"><img src="assets/specialite-2.jpg" alt="" width="480" height="312" loading="lazy"></div><h3>Commande</h3></a></li>
         </ul>
-        <a class="button outline" href="https://fr.restaurantguru.com/La-Ricetta-Di-Giulia-Tunis">Voir la fiche et le menu</a>
+      </div>
+    </section>
+    <section class="menu" id="menu">
+      <div class="wrap menu-layout">
+        <div><p class="kicker">Menu</p><h2>La carte.</h2><p class="intro">Découvrez la sélection, puis consultez les informations du restaurant pour la carte complète.</p><a class="button outline" href="https://fr.restaurantguru.com/La-Ricetta-Di-Giulia-Tunis">Voir la fiche et le menu</a></div>
+        <div class="menu-list">
+          <details id="carte-1"><summary>Pizza en plaque</summary><p>Une pizza rectangulaire, typique du service à la coupe.</p></details>
+          <details id="carte-2"><summary>Commande</summary><p>Pour voir les garnitures disponibles, consultez la carte du restaurant.</p></details>
+        </div>
+      </div>
+    </section>
+    <section class="reviews" id="avis">
+      <div class="wrap review-layout">
+        <div><p class="kicker">Google Maps</p><h2>Avis des clients.</h2></div>
+        <div class="review-panel">
+          <span class="reviews-emblem" aria-hidden="true">☆</span>
+          <p>Retrouvez les notes et les avis des visiteurs sur la fiche Google Maps du restaurant.</p>
+          <a class="button outline" href="https://www.google.com/maps/search/?api=1&amp;query=La+Ricetta+Di+Giulia+Les+Berges+du+Lac+2+Tunis">Lire les avis sur Google Maps</a>
+        </div>
+      </div>
+    </section>
+    <section class="contact" id="contact">
+      <div class="wrap contact-layout">
+        <h2>Commander.</h2>
+        <div><p>Consultez les options de commande et les disponibilités auprès du restaurant.</p><a class="button" href="tel:+21624327777">Commander par téléphone</a></div>
       </div>
     </section>
     <section class="visit wrap" id="visite">
